@@ -16,8 +16,6 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
     - [Continued development](#continued-development)
   - [Author](#author)
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
-
 ## Overview
 
 A blog preview card about HTML and CSS, featuring informative text alongside the developer's profile photo and name.
@@ -30,7 +28,7 @@ Users should be able to:
 
 ### Screenshot
 
-![Screenshot of the solution](./assets/images/Captura%20de%20pantalla%202026-12-24%20173109.png)
+![Screenshot of the solution](./assets/images/screenshot.png)
 
 ### Links
 
